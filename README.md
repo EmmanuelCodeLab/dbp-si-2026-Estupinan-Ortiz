@@ -1,6 +1,9 @@
-# DBP - SI 2026
+# Desarrollo Basado en Plataformas
 
-Repositorio compartido para la asignatura Desarrollo Basado en Plataformas.
+## Información de la asignatura
+
+- Asignatura: Desarrollo Basado en Plataformas
+- Periodo: 2026
 
 ## Integrantes
 
@@ -9,4 +12,26 @@ Repositorio compartido para la asignatura Desarrollo Basado en Plataformas.
 
 ## Proyectos
 
-En este repositorio se almacenarán los proyectos desarrollados durante las clases de la asignatura.
+### Integrante 1
+
+- Clase 10: Mi primer Backend.
+- Clase 11: API de Productos.
+
+### Integrante 2
+
+- Clase 10: Mi primer Backend.
+- Clase 11: API de Productos.
+
+## Instalación y ejecución
+
+Para ejecutar los proyectos de Node.js:
+
+1. Clonar el repositorio.
+2. Ingresar a la carpeta del proyecto.
+3. Instalar las dependencias:
+
+npm install
+
+4. Ejecutar el servidor:
+
+node server.js

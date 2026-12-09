@@ -2,25 +2,25 @@
 
 ## Información de la asignatura
 
-- Asignatura: Desarrollo Basado en Plataformas
-- Periodo: 2026
+* Asignatura: Desarrollo Basado en Plataformas
+* Periodo: 2026
 
 ## Integrantes
 
-- Integrante 1: Estupiñán Navia Emmanuel Javier 
-- Integrante 2: Ortiz Villamar Mercedes Dayana 
+* Integrante 1: Estupiñán Navia Emmanuel Javier
+* Integrante 2: Ortiz Villamar Mercedes Dayana
 
 ## Proyectos
 
 ### Integrante 1
 
-- Clase 10: Mi primer Backend.
-- Clase 11: API de Productos.
+* Clase 10: Mi primer Backend.
+* Clase 11: API de Productos.
 
 ### Integrante 2
 
-- Clase 10: Mi primer Backend.
-- Clase 11: API de Productos.
+* Clase 10: Mi primer Backend.
+* Clase 11: API de Productos.
 
 ## Instalación y ejecución
 
@@ -35,3 +35,6 @@ npm install
 4. Ejecutar el servidor:
 
 node server.js
+
+Documentación actualizada por Mercedes Dayana Ortiz Villamar
+

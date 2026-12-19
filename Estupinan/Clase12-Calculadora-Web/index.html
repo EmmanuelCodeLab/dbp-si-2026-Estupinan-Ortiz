@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Calculadora web desarrollada con HTML, CSS y JavaScript">
+
+    <title>Calculadora Web</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <section class="calculadora">
+
+            <h1>Calculadora</h1>
+
+            <!-- Pantalla de la calculadora -->
+            <div class="pantalla">
+
+                <div class="operacion" id="operacion">
+                    0
+                </div>
+
+                <div class="resultado" id="resultado"></div>
+
+            </div>
+
+            <!-- Botones -->
+            <div class="botones">
+
+                <button class="especial" data-accion="limpiar">C</button>
+                <button class="especial" data-accion="borrar">⌫</button>
+                <button class="especial" data-accion="porcentaje">%</button>
+                <button class="operador" data-operador="/">÷</button>
+
+                <button data-numero="7">7</button>
+                <button data-numero="8">8</button>
+                <button data-numero="9">9</button>
+                <button class="operador" data-operador="*">×</button>
+
+                <button data-numero="4">4</button>
+                <button data-numero="5">5</button>
+                <button data-numero="6">6</button>
+                <button class="operador" data-operador="-">−</button>
+
+                <button data-numero="1">1</button>
+                <button data-numero="2">2</button>
+                <button data-numero="3">3</button>
+                <button class="operador" data-operador="+">+</button>
+
+                <button data-numero="0" class="cero">0</button>
+                <button data-accion="decimal">.</button>
+                <button class="igual" data-accion="calcular">=</button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/calculadora.js"></script>
+
+</body>
+
+</html>

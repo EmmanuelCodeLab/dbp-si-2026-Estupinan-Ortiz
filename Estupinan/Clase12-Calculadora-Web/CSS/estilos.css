@@ -1,0 +1,209 @@
+/* Configuración general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+}
+
+/* Contenedor principal */
+
+.contenedor {
+    width: 100%;
+    max-width: 380px;
+}
+
+/* Calculadora */
+
+.calculadora {
+    background-color: #1e293b;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Título */
+
+h1 {
+    color: white;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    font-size: 25px;
+}
+
+/* Pantalla */
+
+.pantalla {
+    width: 100%;
+    min-height: 120px;
+
+    background-color: #0f172a;
+
+    color: white;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: flex-end;
+
+    overflow: hidden;
+}
+
+/* Operación ingresada */
+
+.operacion {
+    width: 100%;
+
+    min-height: 50px;
+
+    font-size: 32px;
+
+    text-align: right;
+
+    overflow-wrap: anywhere;
+}
+
+/* Resultado automático */
+
+.resultado {
+    width: 100%;
+
+    min-height: 30px;
+
+    font-size: 22px;
+
+    color: #94a3b8;
+
+    text-align: right;
+
+    overflow-wrap: anywhere;
+}
+
+/* Distribución de botones */
+
+.botones {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+/* Botones generales */
+
+button {
+    height: 65px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background-color: #334155;
+
+    color: white;
+
+    font-size: 23px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #475569;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Botones especiales */
+
+.especial {
+    background-color: #64748b;
+}
+
+.especial:hover {
+    background-color: #94a3b8;
+}
+
+/* Operadores */
+
+.operador {
+    background-color: #2563eb;
+}
+
+.operador:hover {
+    background-color: #3b82f6;
+}
+
+/* Botón igual */
+
+.igual {
+    background-color: #16a34a;
+}
+
+.igual:hover {
+    background-color: #22c55e;
+}
+
+/* Botón cero */
+
+.cero {
+    grid-column: span 2;
+}
+
+/* Adaptación para pantallas grandes */
+
+@media (min-width: 600px) {
+
+    .contenedor {
+        max-width: 400px;
+    }
+
+    button {
+        height: 70px;
+    }
+
+    .pantalla {
+        min-height: 140px;
+    }
+
+    .operacion {
+        font-size: 38px;
+    }
+
+    .resultado {
+        font-size: 25px;
+    }
+
+}

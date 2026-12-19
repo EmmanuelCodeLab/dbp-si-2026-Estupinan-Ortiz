@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>¿Dónde estoy? | Geolocalización UTM</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+            <h1>¿Dónde estoy?</h1>
+
+            <span id="estado"></span>
+        </header>
+
+        <section class="informacion">
+
+            <h2>Mi ubicación actual</h2>
+
+            <p>
+                Presiona el botón para conocer tu ubicación
+                y visualizarla en el mapa.
+            </p>
+
+            <button id="ubicar">
+                Mostrar mi ubicación
+            </button>
+
+            <div class="resultados">
+
+                <p id="info">
+                    Presione el botón para obtener su ubicación.
+                </p>
+
+                <p id="coordenadas">
+                    Latitud: -- | Longitud: --
+                </p>
+
+                <p id="precision">
+                    Precisión: --
+                </p>
+
+                <p id="distancia">
+                    Distancia a la UTM: --
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="seccion-mapa">
+
+            <h2>Mapa de ubicación</h2>
+
+            <div id="mapa"></div>
+
+        </section>
+
+        <footer>
+            <p>
+                Práctica de Desarrollo Basado en Plataformas
+                - Clase 13
+            </p>
+
+            <p>
+                Universidad Técnica de Manabí
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <!-- Archivo JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>

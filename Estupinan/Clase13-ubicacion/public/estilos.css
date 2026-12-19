@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f1;
+    color: #333;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #4b8b45;
+    padding-bottom: 15px;
+}
+
+h1 {
+    color: #28632c;
+}
+
+h2 {
+    color: #28632c;
+    margin-bottom: 15px;
+}
+
+#estado {
+    font-weight: bold;
+}
+
+.online {
+    color: #15803d;
+}
+
+.offline {
+    color: #b91c1c;
+}
+
+.informacion {
+    margin-bottom: 25px;
+}
+
+.informacion p {
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #398442;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #24652c;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+.resultados {
+    background-color: #edf6ed;
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 5px solid #398442;
+    border-radius: 5px;
+}
+
+.resultados p {
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.seccion-mapa {
+    margin-top: 25px;
+}
+
+#mapa {
+    height: 450px;
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .contenedor {
+        padding: 15px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #mapa {
+        height: 350px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
